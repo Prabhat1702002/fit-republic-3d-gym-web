@@ -1,0 +1,1176 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fit Republic by Vineet — Indore&#39;s Premier CrossFit &amp; Functional Training Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="59db2ab896350d92===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian-black': '#0A0A0C',
+        'carbon-charcoal': '#141418',
+        'electric-gold': '#F5C518',
+        'gold-hover': '#FFD53D',
+        'gold-dark': '#241A00',
+        'primary': '#F5C518',
+        'on-primary': '#0A0A0C',
+        'secondary': '#24242B',
+        'on-secondary': '#FFFFFF',
+        'surface': '#0A0A0C',
+        'on-surface': '#FFFFFF',
+        'surface-container-low': '#101014',
+        'surface-container': '#141418',
+        'surface-container-high': '#1C1C22',
+        'on-surface-variant': '#B4B4BE',
+        'outline': '#2E2E38',
+        'outline-gold': '#6B5608',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'error': '#EF4444',
+        'on-error': '#3C0909',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '74px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['52px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '1.2px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'tilt-response': '120ms',
+        'state-change': '180ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'tilt-response': '0ms',
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'tilt-response': 'cubic-bezier(0.2, 0.8, 0.2, 1)',
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* 3D Perspective & Gold Spotlight Card Effects */
+    .tilt-card {
+      transform-style: preserve-3d;
+      will-change: transform;
+      position: relative;
+      overflow: hidden;
+    }
+    .tilt-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: radial-gradient(
+        420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(245, 197, 24, 0.55),
+        rgba(245, 197, 24, 0.12) 40%,
+        transparent 75%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 220ms ease;
+    }
+    .tilt-card:hover::before {
+      opacity: 1;
+    }
+    .tilt-card-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        380px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(245, 197, 24, 0.10),
+        transparent 65%
+      );
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 220ms ease;
+    }
+    .tilt-card:hover .tilt-card-glow {
+      opacity: 1;
+    }
+
+    /* Custom Range Slider */
+    input[type="range"].gold-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 9999px;
+      background: #2E2E38;
+      outline: none;
+    }
+    input[type="range"].gold-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 9999px;
+      background: #F5C518;
+      border: 2px solid #0A0A0C;
+      cursor: pointer;
+      box-shadow: 0 0 12px rgba(245, 197, 24, 0.5);
+    }
+
+    /* Subtle 3D Wireframe Ring Rotation */
+    @keyframes spinSlow3D {
+      0% { transform: rotateX(68deg) rotateZ(0deg); }
+      100% { transform: rotateX(68deg) rotateZ(360deg); }
+    }
+    .wireframe-ring {
+      animation: spinSlow3D 22s linear infinite;
+      transform-style: preserve-3d;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .wireframe-ring { animation: none; }
+      .tilt-card { transform: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary overflow-x-hidden">
+
+  <!-- 1. STICKY GLASSMORPHIC NAVBAR -->
+  <header class="sticky top-0 z-50 w-full bg-surface/80 backdrop-blur-md border-b border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Brand Logo + Wordmark -->
+      <a href="#hero" class="flex items-center gap-3 group focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ9u4Uz0Db5KemUC7N3n3zESLnTvVI5AHq_xPGIh8yRTmXIrnF55ucMW6e6Rjidh75fj4ouZ5fyOluIY8jlCWXiiZTzt5MqEJY_6XlyqBiiAtquLO1Kz_dBTMoQg7jDc8KiqCloK91LRxqgG-dhgZbSGlAuGP5Glu18utvFUHdHw2r-tobC-a8yjyfQfr4HakkS2ui9QBI43QWRAWyH7Zun962AU3VA1vGt5PaceSWzJ2l2UeJunki2uHn" alt="Fit Republic by Vineet Emblem" class="w-11 h-11 rounded object-cover border border-outline-gold" data-stitch-original-src="86b228a0a09ef7f1===../../uploads/bold-fit-republic-kettlebell-emblem-374ac9.png">
+        <div class="flex flex-col">
+          <span class="font-headline text-headline-md text-on-surface uppercase tracking-wide leading-none" data-design-text-token="headline-md">FIT REPUBLIC</span>
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">BY VINEET • INDORE</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="#programs" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Programs</a>
+        <a href="#calculator" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">3D Goal Calculator</a>
+        <a href="#arena" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Studios</a>
+        <a href="#testimonials" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Transformations</a>
+        <a href="#locations" class="font-label text-label-md text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-md">Locations</a>
+      </nav>
+
+      <!-- Navbar CTA + Mobile Toggle -->
+      <div class="flex items-center gap-gutter-sm">
+        <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20session%20at%20Fit%20Republic%20Indore!" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider transition-transform duration-state-change ease-state-change hover:bg-gold-hover hover:-translate-y-0.5 shadow-lg shadow-primary/20">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">bolt</span>
+          <span data-design-text-token="label-lg">Book Free Trial</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded bg-surface-container border border-outline text-on-surface hover:border-primary hover:text-primary transition-colors">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" hidden class="lg:hidden border-t border-outline bg-surface-container px-gutter-md py-gutter-lg">
+      <nav class="flex flex-col gap-gutter-md">
+        <a href="#programs" class="mobile-nav-link font-headline text-headline-md text-on-surface hover:text-primary uppercase" data-design-text-token="headline-md">Programs</a>
+        <a href="#calculator" class="mobile-nav-link font-headline text-headline-md text-on-surface hover:text-primary uppercase" data-design-text-token="headline-md">3D Goal Calculator</a>
+        <a href="#arena" class="mobile-nav-link font-headline text-headline-md text-on-surface hover:text-primary uppercase" data-design-text-token="headline-md">Studios</a>
+        <a href="#testimonials" class="mobile-nav-link font-headline text-headline-md text-on-surface hover:text-primary uppercase" data-design-text-token="headline-md">Transformations</a>
+        <a href="#locations" class="mobile-nav-link font-headline text-headline-md text-on-surface hover:text-primary uppercase" data-design-text-token="headline-md">Locations</a>
+        <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20session%20at%20Fit%20Republic%20Indore!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span data-design-text-token="label-lg">Book Free Trial on WhatsApp</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. FULL-SCREEN 3D PARALLAX HERO -->
+    <section id="hero" class="relative min-h-screen flex flex-col justify-between overflow-hidden border-b border-outline">
+      <!-- Background Image with Mouse-Driven 3D Parallax -->
+      <div id="hero-parallax-bg" class="absolute inset-0 scale-105 transition-transform duration-tilt-response ease-tilt-response pointer-events-none">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTiL8PmCOv90bpHqlHh6r4unSagpWAQDIze3JsOsGWD8AaHF-CB8aep1kIvgNinleiweQln4RUdfEucck6OdX96f57f8Z-aNYlanW-SVMbDQBJ7AQFLtWjTs6f6eUk1Ev-APqRbTu_0byG3zUPqLehDe6sz_4al44QW6hDNI1jR7ZqkR_ibWAr7xjWjB6riWFozSkKgF6oAIZOeYieF8WsX40TCWHOAVgeVypBLxWjbReU6_JCM3JS1I1_" alt="Fit Republic by Vineet dark industrial CrossFit rig and strength arena" class="w-full h-full object-cover object-center opacity-55" data-stitch-original-src="4715883081524b49===../../uploads/industrial-gym-with-warm-lighting-21646d.png">
+      </div>
+
+      <!-- Dark Obsidian Vignette + Subtle Gold Ambient Glow -->
+      <div class="absolute inset-0 bg-gradient-to-b from-surface/90 via-surface/65 to-surface pointer-events-none"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-surface/95 via-surface/40 to-surface/80 pointer-events-none"></div>
+
+      <!-- Subtle 3D Rotating Wireframe Ring Behind Headline -->
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none overflow-hidden opacity-25" aria-hidden="true">
+        <div class="w-[520px] h-[520px] md:w-[760px] md:h-[760px] rounded-full border border-primary/50 wireframe-ring flex items-center justify-center">
+          <div class="w-[380px] h-[380px] md:w-[560px] md:h-[560px] rounded-full border border-dashed border-primary/40"></div>
+        </div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-lg pt-16 md:pt-24 pb-12 flex-1 flex flex-col justify-center">
+        <div class="max-w-3xl flex flex-col gap-gutter-lg">
+          <!-- Crest + Top Pill Badge -->
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ9u4Uz0Db5KemUC7N3n3zESLnTvVI5AHq_xPGIh8yRTmXIrnF55ucMW6e6Rjidh75fj4ouZ5fyOluIY8jlCWXiiZTzt5MqEJY_6XlyqBiiAtquLO1Kz_dBTMoQg7jDc8KiqCloK91LRxqgG-dhgZbSGlAuGP5Glu18utvFUHdHw2r-tobC-a8yjyfQfr4HakkS2ui9QBI43QWRAWyH7Zun962AU3VA1vGt5PaceSWzJ2l2UeJunki2uHn" alt="Fit Republic Crest" class="w-12 h-12 rounded-full object-cover border-2 border-primary shadow-lg shadow-primary/20" data-stitch-original-src="86b228a0a09ef7f1===../../uploads/bold-fit-republic-kettlebell-emblem-374ac9.png">
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-surface-container/90 backdrop-blur-md border border-outline-gold">
+              <span class="material-symbols-outlined text-primary text-base" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+              <span class="font-label text-label-sm text-primary uppercase tracking-wider" data-design-text-token="label-sm">4.9 RATED • 738+ REVIEWS ACROSS 2 INDORE STUDIOS</span>
+            </div>
+          </div>
+
+          <!-- Giant Bold Headline -->
+          <h1 class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface uppercase tracking-tight text-balance" data-design-text-token="display-xl">
+            BE CONSISTENT.<br>
+            WORK HARD.<br>
+            <span class="text-primary">DOMINATE.</span>
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="font-body text-body-lg text-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+            Indore&#39;s highest-rated CrossFit, Functional Training &amp; Personal Transformation Studio — led by <strong class="text-on-surface font-semibold">Vineet Huria</strong>.
+          </p>
+
+          <!-- Dual CTAs -->
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%20want%20to%20book%20my%20free%20trial%20session%20at%20Fit%20Republic%20Indore!" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider transition-transform duration-state-change ease-state-change hover:bg-gold-hover hover:-translate-y-0.5 shadow-xl shadow-primary/25">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Book Free Trial on WhatsApp</span>
+            </a>
+
+            <a href="#calculator" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded bg-surface-container/80 backdrop-blur-md border border-outline text-on-surface font-headline text-label-lg uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:border-primary hover:text-primary">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">calculate</span>
+              <span data-design-text-token="label-lg">Calculate My Fitness Plan</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated 4-Column Glassmorphic Stats Bar -->
+      <div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-gutter-lg pb-gutter-xl">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md p-gutter-lg rounded-lg bg-surface-container/80 backdrop-blur-md border border-outline">
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-lg text-primary tabular-nums" data-counter="4.9" data-suffix="★" data-decimals="1" data-design-text-token="headline-lg">4.9★</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Google Rating</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-counter="738" data-suffix="+" data-decimals="0" data-design-text-token="headline-lg">738+</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Verified Google Reviews</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-lg text-on-surface tabular-nums" data-counter="2" data-suffix data-decimals="0" data-design-text-token="headline-lg">2</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Indore Studios (Saket &amp; Bypass)</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-lg text-primary tabular-nums" data-counter="100" data-suffix="%" data-decimals="0" data-design-text-token="headline-lg">100%</span>
+            <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Coached Sessions</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 3D INTERACTIVE TRAINING PROGRAMS GRID -->
+    <section id="programs" class="py-section-sm md:py-section-lg border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">TRAINING DISCIPLINES</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase" data-design-text-token="display-lg">
+              ENGINEERED FOR REAL RESULTS
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Every workout is coach-led, form-focused, and scaled to your fitness level — zero guesswork, zero boring routines.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Program 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">fitness_center</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">CrossFit &amp; Functional Training</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Daily varied WODs, Olympic barbell mastery, and functional strength circuits designed to build real-world power and stamina.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Onsite Studio Coaching</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27m%20interested%20in%20CrossFit%20%26%20Functional%20Training." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Try Free</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">local_fire_department</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Personal Transformation</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                1-on-1 coaching directly with Vineet Huria. Tailored fat loss, lean muscle gain, and sustainable nutrition accountability.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">1-on-1 With Vineet Huria</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%20want%20to%20start%201-on-1%20Personal%20Transformation." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Apply Now</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">timer</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">F45 &amp; HIIT Conditioning</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                High-energy, team-style metabolic conditioning intervals that torch calories, elevate heart rate, and keep every session electric.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Group Challenges</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20join%20an%20F45%20%26%20HIIT%20Conditioning%20session." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Join Class</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">exercise</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Kettlebell &amp; Olympic Strength</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Form-focused progressive overload with competition kettlebells, squat racks, and compound lifts for explosive core power.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Form-Focused Strength</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27m%20interested%20in%20Kettlebell%20%26%20Olympic%20Strength." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Book Trial</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 5 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">self_improvement</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Yoga, Mobility &amp; Recovery</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Guided mobility flows, joint decompression, and breathwork to fix posture, prevent injuries, and accelerate recovery.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Flexibility &amp; Posture</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20try%20Yoga%20%26%20Mobility%20sessions." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Learn More</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 6 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="w-12 h-12 rounded bg-surface-container-high border border-outline-gold flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">public</span>
+              </div>
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Online &amp; Outdoor Coaching</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Flexible hybrid coaching via live online classes and weekend outdoor bootcamps — stay consistent wherever your schedule takes you.
+              </p>
+            </div>
+            <div class="relative z-10 pt-2 border-t border-outline flex items-center justify-between">
+              <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Online &amp; Outdoor</span>
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27m%20interested%20in%20Online%20%26%20Outdoor%20Coaching." target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-on-surface hover:text-primary inline-flex items-center gap-1">
+                <span data-design-text-token="label-md">Get Started</span>
+                <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE "3D FITNESS GOAL & CALORIE CALCULATOR" -->
+    <section id="calculator" class="py-section-sm md:py-section-lg bg-surface-container-low border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="text-center max-w-2xl mx-auto mb-12 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">PERSONALIZED BLUEPRINT</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase" data-design-text-token="display-lg">
+            3D FITNESS GOAL &amp; CALORIE CALCULATOR
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Dial in your metrics below to get your instant BMI, daily calorie target, and recommended Fit Republic program.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl p-gutter-lg md:p-gutter-xl rounded-xl bg-surface-container border border-outline-gold shadow-2xl">
+          <!-- Left Controls -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <!-- Age Slider -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <label for="calc-age" class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Age (Years)</label>
+                <span id="val-age" class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">28 yrs</span>
+              </div>
+              <input id="calc-age" type="range" min="16" max="65" value="28" class="gold-slider w-full">
+            </div>
+
+            <!-- Height Slider -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <label for="calc-height" class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Height (cm)</label>
+                <span id="val-height" class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">174 cm</span>
+              </div>
+              <input id="calc-height" type="range" min="140" max="210" value="174" class="gold-slider w-full">
+            </div>
+
+            <!-- Weight Slider -->
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <label for="calc-weight" class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Weight (kg)</label>
+                <span id="val-weight" class="font-mono text-mono-md text-primary tabular-nums" data-design-text-token="mono-md">74 kg</span>
+              </div>
+              <input id="calc-weight" type="range" min="40" max="130" value="74" class="gold-slider w-full">
+            </div>
+
+            <!-- Goal Selection -->
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Primary Fitness Goal</span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm" id="goal-selector">
+                <button type="button" data-goal="Fat Loss" class="goal-btn px-gutter-md py-3 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider border border-primary transition-colors">
+                  <span data-design-text-token="label-lg">Fat Loss</span>
+                </button>
+                <button type="button" data-goal="Muscle Gain" class="goal-btn px-gutter-md py-3 rounded bg-surface-container-high text-on-surface-variant font-headline text-label-lg uppercase tracking-wider border border-outline hover:border-primary transition-colors">
+                  <span data-design-text-token="label-lg">Muscle Gain</span>
+                </button>
+                <button type="button" data-goal="Athletic Conditioning" class="goal-btn px-gutter-md py-3 rounded bg-surface-container-high text-on-surface-variant font-headline text-label-lg uppercase tracking-wider border border-outline hover:border-primary transition-colors">
+                  <span data-design-text-token="label-lg">Athletic Conditioning</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Preferred Branch -->
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-md text-on-surface uppercase" data-design-text-token="label-md">Preferred Indore Studio</span>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm" id="branch-pref-selector">
+                <button type="button" data-branch="Saket Flagship" class="branch-pref-btn px-gutter-md py-3 rounded bg-surface-container-high text-primary font-label text-label-md border border-primary transition-colors">
+                  <span data-design-text-token="label-md">Saket Flagship</span>
+                </button>
+                <button type="button" data-branch="Bicholi Mardana Bypass" class="branch-pref-btn px-gutter-md py-3 rounded bg-surface-container-high text-on-surface-variant font-label text-label-md border border-outline hover:border-primary transition-colors">
+                  <span data-design-text-token="label-md">Bicholi Mardana Bypass</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Live Output Panel -->
+          <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container-high border border-outline">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between border-b border-outline pb-3">
+                <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">YOUR LIVE SNAPSHOT</span>
+                <span class="material-symbols-outlined text-primary" aria-hidden="true">analytics</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <div class="p-gutter-md rounded bg-surface-container border border-outline flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">BMI Score</span>
+                  <span id="out-bmi" class="font-headline text-headline-lg text-on-surface tabular-nums" data-design-text-token="headline-lg">24.4</span>
+                  <span id="out-bmi-cat" class="font-label text-label-sm text-success uppercase" data-design-text-token="label-sm">Healthy Weight</span>
+                </div>
+
+                <div class="p-gutter-md rounded bg-surface-container border border-outline flex flex-col gap-1">
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Daily Target</span>
+                  <span id="out-calories" class="font-headline text-headline-lg text-primary tabular-nums" data-design-text-token="headline-lg">2,080</span>
+                  <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">kcal / day</span>
+                </div>
+              </div>
+
+              <div class="p-gutter-md rounded bg-surface-container border border-outline-gold flex flex-col gap-1">
+                <span class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Recommended Program</span>
+                <span id="out-program" class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">F45 &amp; HIIT + Personal Transformation</span>
+                <p id="out-program-note" class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+                  High-burn metabolic intervals paired with coached nutrition tracking.
+                </p>
+              </div>
+            </div>
+
+            <a id="whatsapp-plan-cta" href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20here%20is%20my%20Fit%20Republic%20Plan%3A%20Goal%3A%20Fat%20Loss%20%7C%20BMI%3A%2024.4%20%7C%20Target%3A%202080%20kcal%2Fday%20%7C%20Branch%3A%20Saket%20Flagship." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-4 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider transition-transform duration-state-change ease-state-change hover:bg-gold-hover hover:-translate-y-0.5 shadow-lg shadow-primary/20">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">send</span>
+              <span data-design-text-token="label-lg">Send My Plan to Vineet on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. "INSIDE THE ARENA" REAL STUDIO SHOWCASE -->
+    <section id="arena" class="py-section-sm md:py-section-lg border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">INSIDE THE ARENA</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase" data-design-text-token="display-lg">
+              REAL FLOOR. REAL ENERGY.
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-md" data-design-text-token="body-md">
+            Step onto Indore&#39;s sharpest CrossFit &amp; strength floor — sanitized equipment, form-first coaching, and an inclusive, women-friendly community.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl items-stretch">
+          <!-- Real CrossFit Floor Photo -->
+          <article class="tilt-card rounded-xl bg-surface-container border border-outline overflow-hidden flex flex-col transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="relative h-80 md:h-96 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAClM2mEpisws-qY80PkVxWStjkV6gIXd8FixxgQiJeusJHTxWuFGho911Mt_T7EOX3cUhGpRp7wravIo8yjB-K97jtgoVCgNhce3AWEFHUxYoqB_BbUI5cNGv8iQZTYWUJHDZH1U1xZej7G8uH-U02tnCsGU0rM2LxgUDOBXziBF262FNlElbQC9lRnCzrz7bRMCE-iC6Z5jmgtRof7DEtO2lo9FXCroR6ofsy-0_DlsOC_5rL-f-5Y8JW" alt="Fit Republic CrossFit floor with members squatting and wall motto BE CONSISTENT. WORK HARD. DOMINATE." class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105" data-stitch-original-src="4fb7e61e20d9cd09===../../uploads/fit_republic_crossfit_floor_hd-394ca6.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-surface/85 backdrop-blur-md border border-outline-gold font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">
+                COMMUNITY &amp; CROSSFIT FLOOR
+              </span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm relative z-10">
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Women-Friendly, Team-Driven Atmosphere</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Train alongside a supportive crew under watchful coaching eyes. Every barbell lift and WOD is scaled safely for beginners and athletes alike.
+              </p>
+            </div>
+          </article>
+
+          <!-- Real Strength Zone Photo -->
+          <article class="tilt-card rounded-xl bg-surface-container border border-outline overflow-hidden flex flex-col transition-transform duration-tilt-response ease-tilt-response">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="relative h-80 md:h-96 overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVz63AT0MKaCLogUGfjGHEKzAaBhxe-5tThopcTORS-zy-XLj7Bgmwn5FHnafnJQXzRcN9jr3PEWefd34OvMZj_YPPRXx71CbOsbe_8wxjrTgVE6mZuGaCiAjjcRcWXSw21oJ9TAWTCwBPQsRAtegWu7OTjHC0XLzNLzntxrwSEv6q443QeKnr1h83WZ22AXuuU67XYb9Rb7Kv73-kVA1fqPA_Mq-wKA8RUPOSGLhbCHbfjJuFtGJaW4k" alt="Fit Republic strength zone with Smith machine, yellow weight plates, and pull-up rig" class="w-full h-full object-cover object-center transition-transform duration-surface-enter hover:scale-105" data-stitch-original-src="854e8d533dd6eca3===../../uploads/code_generated_image-7-9d1745.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+              <span class="absolute top-4 left-4 px-3 py-1 rounded bg-surface/85 backdrop-blur-md border border-outline-gold font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">
+                STRENGTH &amp; CONDITIONING ZONE
+              </span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm relative z-10">
+              <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Sanitized Studio &amp; Pro-Grade Rigs</h3>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Spotless training zones, bumper plates, kettlebells, and gender-neutral restrooms maintained to strict hygiene standards every day.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. INTERACTIVE TWO-BRANCH LOCATION SWITCHER -->
+    <section id="locations" class="py-section-sm md:py-section-lg bg-surface-container-low border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-10">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">2 INDORE STUDIOS</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase" data-design-text-token="display-lg">
+              CHOOSE YOUR STUDIO
+            </h2>
+          </div>
+
+          <!-- Segmented Tab Switcher -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Indore Studio Locations" class="inline-flex p-gutter-xs rounded-md bg-surface-container border border-outline gap-gutter-xs">
+              <button role="tab" id="tab-saket" aria-selected="true" aria-controls="panel-saket" tabindex="0" class="branch-tab px-gutter-md md:px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Saket Flagship</span>
+              </button>
+              <button role="tab" id="tab-bypass" aria-selected="false" aria-controls="panel-bypass" tabindex="-1" class="branch-tab px-gutter-md md:px-gutter-lg py-2.5 rounded text-on-surface-variant hover:text-on-surface font-headline text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Bicholi Mardana Bypass</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 1: Saket Flagship -->
+        <div role="tabpanel" id="panel-saket" aria-labelledby="tab-saket" tabindex="0" class="p-gutter-lg md:p-gutter-xl rounded-xl bg-surface-container border border-outline-gold grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-3 py-1 rounded-full bg-primary/15 border border-outline-gold font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">4.9★ • 492 Google Reviews</span>
+                <span class="px-3 py-1 rounded-full bg-success/15 border border-success/40 font-label text-label-sm text-success uppercase inline-flex items-center gap-1" data-design-text-token="label-sm">
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                  Mon–Sat Open
+                </span>
+              </div>
+
+              <h3 class="font-headline text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">
+                Fit Republic — Saket Flagship
+              </h3>
+
+              <p class="font-body text-body-lg text-on-surface-variant flex items-center gap-2" data-design-text-token="body-lg">
+                <span class="material-symbols-outlined text-primary mt-1 shrink-0" aria-hidden="true">location_on</span>
+                <span>Bhaskar Apartment, Saket, Gulmohar Extension, Paliwal Nagar, Indore, Madhya Pradesh 452018</span>
+              </p>
+
+              <!-- Facilities & Payments -->
+              <div class="flex flex-wrap gap-gutter-sm pt-2">
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">verified</span>
+                  Clean Sanitized Studio
+                </span>
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">wc</span>
+                  Gender-Neutral Restrooms
+                </span>
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">contactless</span>
+                  Google Pay, NFC &amp; Cards
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-4 border-t border-outline">
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20at%20Saket%20Flagship%20Studio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider hover:bg-gold-hover transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Book Trial at Saket</span>
+              </a>
+              <a href="tel:+919826212222" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container-high border border-outline text-on-surface font-headline text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call +91 98262 12222</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="lg:col-span-5 p-gutter-lg rounded-lg bg-surface-container-high border border-outline flex flex-col gap-gutter-md">
+            <h4 class="font-headline text-headline-md text-on-surface uppercase border-b border-outline pb-3" data-design-text-token="headline-md">Opening Hours</h4>
+            <div class="flex flex-col gap-3 font-body text-body-md">
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Monday – Wednesday</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">6:30 AM – 9:00 PM</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Thursday – Friday</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">6:00 AM – 9:00 PM</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Saturday</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">7:00 AM – 9:00 PM</span>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-outline">
+                <span class="text-on-surface-variant">Sunday</span>
+                <span class="font-mono text-mono-md text-error uppercase">Closed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Bicholi Mardana Bypass -->
+        <div role="tabpanel" id="panel-bypass" aria-labelledby="tab-bypass" tabindex="0" hidden class="p-gutter-lg md:p-gutter-xl rounded-xl bg-surface-container border border-outline-gold grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="px-3 py-1 rounded-full bg-primary/15 border border-outline-gold font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">4.9★ • 246 Google Reviews</span>
+                <span class="px-3 py-1 rounded-full bg-success/15 border border-success/40 font-label text-label-sm text-success uppercase inline-flex items-center gap-1" data-design-text-token="label-sm">
+                  <span class="w-2 h-2 rounded-full bg-success"></span>
+                  Mon–Sat Open
+                </span>
+              </div>
+
+              <h3 class="font-headline text-headline-lg text-on-surface uppercase" data-design-text-token="headline-lg">
+                Fit Republic — Bicholi Mardana Bypass
+              </h3>
+
+              <p class="font-body text-body-lg text-on-surface-variant flex items-center gap-2" data-design-text-token="body-lg">
+                <span class="material-symbols-outlined text-primary mt-1 shrink-0" aria-hidden="true">location_on</span>
+                <span>170/3, Bypass Road, Behind Prince Hyundai, Near Snow City, Bicholi Mardana, Indore, Madhya Pradesh 452016</span>
+              </p>
+
+              <!-- Facilities & Payments -->
+              <div class="flex flex-wrap gap-gutter-sm pt-2">
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">verified</span>
+                  Clean Sanitized Studio
+                </span>
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">wc</span>
+                  Gender-Neutral Restrooms
+                </span>
+                <span class="px-3 py-1.5 rounded bg-surface-container-high border border-outline font-body text-body-sm text-on-surface-variant inline-flex items-center gap-1.5" data-design-text-token="body-sm">
+                  <span class="material-symbols-outlined text-primary text-base" aria-hidden="true">contactless</span>
+                  Google Pay, NFC &amp; Cards
+                </span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-4 border-t border-outline">
+              <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20at%20Bicholi%20Mardana%20Bypass%20Studio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider hover:bg-gold-hover transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Book Trial at Bypass Studio</span>
+              </a>
+              <a href="tel:+919826212222" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-surface-container-high border border-outline text-on-surface font-headline text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-lg" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call +91 98262 12222</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hours Card -->
+          <div class="lg:col-span-5 p-gutter-lg rounded-lg bg-surface-container-high border border-outline flex flex-col gap-gutter-md">
+            <h4 class="font-headline text-headline-md text-on-surface uppercase border-b border-outline pb-3" data-design-text-token="headline-md">Opening Hours</h4>
+            <div class="flex flex-col gap-3 font-body text-body-md">
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Monday – Friday</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">6:30 AM – 9:00 PM</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-on-surface-variant">Saturday</span>
+                <span class="font-mono text-mono-md text-on-surface tabular-nums">6:30 AM – 8:30 PM</span>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-outline">
+                <span class="text-on-surface-variant">Sunday</span>
+                <span class="font-mono text-mono-md text-error uppercase">Closed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. VERIFIED MEMBER TESTIMONIALS GRID -->
+    <section id="testimonials" class="py-section-sm md:py-section-lg border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="text-center max-w-2xl mx-auto mb-12 flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">738+ VERIFIED GOOGLE REVIEWS</span>
+          <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase" data-design-text-token="display-lg">
+            WHAT INDORE MEMBERS SAY
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Review 1 -->
+          <article class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="flex items-center gap-1 text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                &#34;Vineet sir gives personal attention to every single member&#39;s posture and form. I dropped 11 kg in 4 months without crash dieting — genuinely the best transformation studio in Indore.&#34;
+              </p>
+            </div>
+            <footer class="relative z-10 pt-3 border-t border-outline flex items-center justify-between">
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Ananya Sharma</p>
+                <p class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Saket Flagship Member</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">verified</span>
+            </footer>
+          </article>
+
+          <!-- Review 2 -->
+          <article class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="flex items-center gap-1 text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                &#34;Zero boredom here. One day it&#39;s CrossFit and Olympic lifts, next day F45 conditioning, kettlebells, or mobility yoga. You feel like part of an athletic team.&#34;
+              </p>
+            </div>
+            <footer class="relative z-10 pt-3 border-t border-outline flex items-center justify-between">
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Rohan Deshmukh</p>
+                <p class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Bypass Studio Member</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">verified</span>
+            </footer>
+          </article>
+
+          <!-- Review 3 -->
+          <article class="tilt-card h-full flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-surface-container border border-outline">
+            <div class="tilt-card-glow" aria-hidden="true"></div>
+            <div class="flex flex-col gap-gutter-md relative z-10">
+              <div class="flex items-center gap-1 text-primary" aria-label="5 out of 5 stars">
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-lg" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                &#34;Super clean, women-friendly, and motivating environment. As a complete beginner to barbells, the coaches made me feel confident from day one.&#34;
+              </p>
+            </div>
+            <footer class="relative z-10 pt-3 border-t border-outline flex items-center justify-between">
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">MeeraPatel</p>
+                <p class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">Saket Flagship Member</p>
+              </div>
+              <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">verified</span>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. HIGH-IMPACT CLOSING CTA BANNER -->
+    <section class="py-section-sm md:py-section-lg bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg">
+        <div class="p-gutter-xl md:p-16 rounded-xl bg-surface-container border border-primary/50 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl shadow-2xl shadow-primary/10">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-primary uppercase tracking-widest" data-design-text-token="label-sm">START YOUR TRANSFORMATION</span>
+            <h2 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface uppercase text-balance" data-design-text-token="display-lg">
+              READY TO TRANSFORM? CLAIM YOUR TRIAL SESSION TODAY.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Message Vineet Huria directly on WhatsApp or call +91 98262 12222 to reserve your spot at Saket or Bicholi Mardana Bypass.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+            <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27m%20ready%20to%20claim%20my%20Fit%20Republic%20trial%20session%20today!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider hover:bg-gold-hover transition-transform hover:-translate-y-0.5">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Claim Trial on WhatsApp</span>
+            </a>
+            <a href="tel:+919826212222" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-4 rounded bg-surface-container-high border border-outline text-on-surface font-headline text-label-lg uppercase tracking-wider hover:border-primary hover:text-primary transition-colors">
+              <span class="material-symbols-outlined text-xl" aria-hidden="true">call</span>
+              <span data-design-text-token="label-lg">+91 98262 12222</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-surface border-t border-outline py-12">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQ9u4Uz0Db5KemUC7N3n3zESLnTvVI5AHq_xPGIh8yRTmXIrnF55ucMW6e6Rjidh75fj4ouZ5fyOluIY8jlCWXiiZTzt5MqEJY_6XlyqBiiAtquLO1Kz_dBTMoQg7jDc8KiqCloK91LRxqgG-dhgZbSGlAuGP5Glu18utvFUHdHw2r-tobC-a8yjyfQfr4HakkS2ui9QBI43QWRAWyH7Zun962AU3VA1vGt5PaceSWzJ2l2UeJunki2uHn" alt="Fit Republic Logo" class="w-12 h-12 rounded object-cover border border-outline-gold" data-stitch-original-src="86b228a0a09ef7f1===../../uploads/bold-fit-republic-kettlebell-emblem-374ac9.png">
+          <div>
+            <p class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">FIT REPUBLIC</p>
+            <p class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">BY VINEET HURIA</p>
+          </div>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          BE CONSISTENT. WORK HARD. DOMINATE. Indore&#39;s 4.9★ rated functional fitness &amp; transformation studio.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Saket Flagship</h3>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          Bhaskar Apartment, Saket, Gulmohar Extension, Paliwal Nagar, Indore, MP 452018
+        </p>
+        <p class="font-mono text-mono-md text-primary" data-design-text-token="mono-md">+91 98262 12222</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Bypass Studio</h3>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          170/3, Bypass Road, Behind Prince Hyundai, Near Snow City, Bicholi Mardana, Indore, MP 452016
+        </p>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          Cards, Google Pay &amp; NFC Accepted
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-headline text-headline-md text-on-surface uppercase" data-design-text-token="headline-md">Quick Links</h3>
+        <nav class="flex flex-col gap-2 font-body text-body-sm text-on-surface-variant">
+          <a href="#programs" class="hover:text-primary transition-colors">Training Programs</a>
+          <a href="#calculator" class="hover:text-primary transition-colors">3D Goal Calculator</a>
+          <a href="#arena" class="hover:text-primary transition-colors">Inside The Arena</a>
+          <a href="#locations" class="hover:text-primary transition-colors">Indore Locations</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg mt-10 pt-6 border-t border-outline flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+      <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">© 2026 Fit Republic by Vineet. All rights reserved.</p>
+      <p class="font-label text-label-sm text-primary uppercase" data-design-text-token="label-sm">4.9★ • 738+ GOOGLE REVIEWS</p>
+    </div>
+  </footer>
+
+  <!-- PERSISTENT FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919826212222?text=Hi%20Vineet%2C%20I%27d%20like%20to%20book%20a%20trial%20session%20at%20Fit%20Republic%20Indore!" target="_blank" rel="noopener noreferrer" aria-label="Chat with Fit Republic on WhatsApp" class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2 px-4 py-3.5 rounded-full bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider shadow-2xl shadow-primary/30 hover:bg-gold-hover hover:scale-105 transition-transform duration-state-change">
+    <span class="material-symbols-outlined text-xl" aria-hidden="true">chat</span>
+    <span class="hidden sm:inline" data-design-text-token="label-lg">Book Trial</span>
+  </a>
+
+  <!-- INTERACTIVE 3D & CALCULATOR SCRIPT -->
+  <script>
+    (function () {
+      // 1. Mobile Navigation Toggle
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+          menuBtn.setAttribute('aria-expanded', String(!isExpanded));
+          mobileMenu.hidden = isExpanded;
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => {
+            menuBtn.setAttribute('aria-expanded', 'false');
+            mobileMenu.hidden = true;
+          });
+        });
+      }
+
+      // 2. Hero Mouse-Driven 3D Parallax
+      const hero = document.getElementById('hero');
+      const parallaxBg = document.getElementById('hero-parallax-bg');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (hero && parallaxBg && !prefersReducedMotion) {
+        hero.addEventListener('mousemove', (e) => {
+          const rect = hero.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          parallaxBg.style.transform = `scale(1.06) translate3d(${-x * 18}px, ${-y * 14}px, 0)`;
+        });
+        hero.addEventListener('mouseleave', () => {
+          parallaxBg.style.transform = 'scale(1.05) translate3d(0, 0, 0)';
+        });
+      }
+
+      // 3. 3D Mouse-Tilt Cards + Dynamic Gold Spotlight
+      if (!prefersReducedMotion) {
+        document.querySelectorAll('.tilt-card').forEach((card) => {
+          card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const px = e.clientX - rect.left;
+            const py = e.clientY - rect.top;
+            const rotateY = ((px / rect.width) - 0.5) * 10;
+            const rotateX = ((py / rect.height) - 0.5) * -10;
+            card.style.setProperty('--mouse-x', `${px}px`);
+            card.style.setProperty('--mouse-y', `${py}px`);
+            card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(6px)`;
+          });
+          card.addEventListener('mouseleave', () => {
+            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
+          });
+        });
+      }
+
+      // 4. Animated Stat Counters
+      document.querySelectorAll('[data-counter]').forEach((el) => {
+        const target = parseFloat(el.getAttribute('data-counter'));
+        const suffix = el.getAttribute('data-suffix') || '';
+        const decimals = parseInt(el.getAttribute('data-decimals') || '0', 10);
+        if (prefersReducedMotion) {
+          el.textContent = target.toFixed(decimals) + suffix;
+          return;
+        }
+        let start = null;
+        const duration = 900;
+        function step(ts) {
+          if (!start) start = ts;
+          const progress = Math.min((ts - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = target * eased;
+          el.textContent = current.toFixed(decimals) + suffix;
+          if (progress < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      });
+
+      // 5. 3D Fitness Goal & Calorie Calculator
+      const ageInput = document.getElementById('calc-age');
+      const heightInput = document.getElementById('calc-height');
+      const weightInput = document.getElementById('calc-weight');
+      const valAge = document.getElementById('val-age');
+      const valHeight = document.getElementById('val-height');
+      const valWeight = document.getElementById('val-weight');
+      const outBmi = document.getElementById('out-bmi');
+      const outBmiCat = document.getElementById('out-bmi-cat');
+      const outCalories = document.getElementById('out-calories');
+      const outProgram = document.getElementById('out-program');
+      const outProgramNote = document.getElementById('out-program-note');
+      const waPlanCta = document.getElementById('whatsapp-plan-cta');
+
+      let selectedGoal = 'Fat Loss';
+      let selectedBranch = 'Saket Flagship';
+
+      function updateCalculator() {
+        const age = parseInt(ageInput.value, 10);
+        const heightCm = parseInt(heightInput.value, 10);
+        const weightKg = parseInt(weightInput.value, 10);
+
+        valAge.textContent = `${age} yrs`;
+        valHeight.textContent = `${heightCm} cm`;
+        valWeight.textContent = `${weightKg} kg`;
+
+        const heightM = heightCm / 100;
+        const bmi = weightKg / (heightM * heightM);
+        outBmi.textContent = bmi.toFixed(1);
+
+        let category = 'Healthy Weight';
+        if (bmi < 18.5) category = 'Underweight';
+        else if (bmi >= 25 && bmi < 30) category = 'Overweight';
+        else if (bmi >= 30) category = 'High Body Fat';
+        outBmiCat.textContent = category;
+
+        // Mifflin-St Jeor Baseline * Moderate Activity (1.45)
+        const bmr = (10 * weightKg) + (6.25 * heightCm) - (5 * age) - 40;
+        const maintenance = bmr * 1.45;
+        let targetCalories = maintenance;
+        let programTitle = 'F45 & HIIT + Personal Transformation';
+        let programNote = 'High-burn metabolic intervals paired with coached nutrition tracking.';
+
+        if (selectedGoal === 'Fat Loss') {
+          targetCalories = Math.max(1400, Math.round((maintenance - 420) / 10) * 10);
+          programTitle = 'F45 & HIIT + Personal Transformation';
+          programNote = 'High-burn metabolic intervals paired with coached nutrition tracking.';
+        } else if (selectedGoal === 'Muscle Gain') {
+          targetCalories = Math.round((maintenance + 320) / 10) * 10;
+          programTitle = 'Kettlebell & Olympic Strength';
+          programNote = 'Progressive barbell & kettlebell overload with protein-focused coaching.';
+        } else {
+          targetCalories = Math.round(maintenance / 10) * 10;
+          programTitle = 'CrossFit & Functional Training';
+          programNote = 'Daily varied WODs, engine conditioning, and mobility recovery.';
+        }
+
+        outCalories.textContent = targetCalories.toLocaleString('en-IN');
+        outProgram.textContent = programTitle;
+        outProgramNote.textContent = programNote;
+
+        const msg = `Hi Vineet, here is my Fit Republic Plan: Goal: ${selectedGoal} | Age: ${age} | Height: ${heightCm}cm | Weight: ${weightKg}kg | BMI: ${bmi.toFixed(1)} (${category}) | Target: ${targetCalories} kcal/day | Suggested: ${programTitle} | Preferred Studio: ${selectedBranch}`;
+        waPlanCta.href = `https://wa.me/919826212222?text=${encodeURIComponent(msg)}`;
+      }
+
+      [ageInput, heightInput, weightInput].forEach((el) => {
+        if (el) el.addEventListener('input', updateCalculator);
+      });
+
+      document.querySelectorAll('.goal-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedGoal = btn.getAttribute('data-goal');
+          document.querySelectorAll('.goal-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'goal-btn px-gutter-md py-3 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider border border-primary transition-colors'
+              : 'goal-btn px-gutter-md py-3 rounded bg-surface-container-high text-on-surface-variant font-headline text-label-lg uppercase tracking-wider border border-outline hover:border-primary transition-colors';
+          });
+          updateCalculator();
+        });
+      });
+
+      document.querySelectorAll('.branch-pref-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedBranch = btn.getAttribute('data-branch');
+          document.querySelectorAll('.branch-pref-btn').forEach((b) => {
+            const active = b === btn;
+            b.className = active
+              ? 'branch-pref-btn px-gutter-md py-3 rounded bg-surface-container-high text-primary font-label text-label-md border border-primary transition-colors'
+              : 'branch-pref-btn px-gutter-md py-3 rounded bg-surface-container-high text-on-surface-variant font-label text-label-md border border-outline hover:border-primary transition-colors';
+          });
+          updateCalculator();
+        });
+      });
+
+      // 6. Two-Branch Location Tab Switcher
+      const tabs = document.querySelectorAll('.branch-tab');
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const targetId = tab.getAttribute('aria-controls');
+          tabs.forEach((t) => {
+            const isSelected = t === tab;
+            t.setAttribute('aria-selected', String(isSelected));
+            t.setAttribute('tabindex', isSelected ? '0' : '-1');
+            t.className = isSelected
+              ? 'branch-tab px-gutter-md md:px-gutter-lg py-2.5 rounded bg-primary text-on-primary font-headline text-label-lg uppercase tracking-wider transition-colors duration-state-change'
+              : 'branch-tab px-gutter-md md:px-gutter-lg py-2.5 rounded text-on-surface-variant hover:text-on-surface font-headline text-label-lg uppercase tracking-wider transition-colors duration-state-change';
+          });
+          document.querySelectorAll('[role="tabpanel"]').forEach((panel) => {
+            panel.hidden = panel.id !== targetId;
+          });
+        });
+      });
+
+      updateCalculator();
+    })();
+  </script>
+
+
+tml&gt;
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Fit Republic by Vineet",
+  "description": "Indore's premier CrossFit, Functional Training & Personal Transformation Studio led by Vineet Huria — explore programs, calculate your fitness plan, and book a free trial across Saket and Bicholi Mardana Bypass studios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

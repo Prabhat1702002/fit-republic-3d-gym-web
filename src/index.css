@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Color Palette */
+  --color-obsidian-black: #0a0a0c;
+  --color-carbon-charcoal: #141418;
+  --color-electric-gold: #f5c518;
+  --color-gold-hover: #ffd53d;
+  --color-gold-dark: #241a00;
+  --color-primary: #f5c518;
+  --color-on-primary: #0a0a0c;
+  --color-secondary: #24242b;
+  --color-on-secondary: #ffffff;
+  --color-surface: #0a0a0c;
+  --color-on-surface: #ffffff;
+  --color-surface-container-low: #101014;
+  --color-surface-container: #141418;
+  --color-surface-container-high: #1c1c22;
+  --color-on-surface-variant: #b4b4be;
+  --color-outline: #2e2e38;
+  --color-outline-gold: #6b5608;
+  --color-success: #22c55e;
+  --color-on-success: #052e16;
+  --color-error: #ef4444;
+  --color-on-error: #3c0909;
+
+  /* Typography */
+  --font-display: "Oswald", sans-serif;
+  --font-headline: "Oswald", sans-serif;
+  --font-title: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Font Sizes */
+  --text-display-xl: 4.5rem;
+  --text-display-xl--line-height: 4.625rem;
+  --text-display-xl--letter-spacing: -0.0625rem;
+  --text-display-xl--font-weight: 700;
+
+  --text-display-xl-mobile: 2.25rem;
+  --text-display-xl-mobile--line-height: 2.5rem;
+  --text-display-xl-mobile--letter-spacing: -0.03125rem;
+  --text-display-xl-mobile--font-weight: 700;
+
+  --text-display-lg: 3.25rem;
+  --text-display-lg--line-height: 3.5rem;
+  --text-display-lg--letter-spacing: -0.03125rem;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 1.875rem;
+  --text-display-lg-mobile--line-height: 2.125rem;
+  --text-display-lg-mobile--letter-spacing: -0.015625rem;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 2.25rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: 0px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 1.75rem;
+  --text-headline-md--letter-spacing: 0.25px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 1.25rem;
+  --text-title-lg--line-height: 1.75rem;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 1.125rem;
+  --text-title-md--line-height: 1.5rem;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.75rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.9375rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.8125rem;
+  --text-body-sm--line-height: 1.25rem;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 0.9375rem;
+  --text-label-lg--line-height: 1.25rem;
+  --text-label-lg--letter-spacing: 1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1.125rem;
+  --text-label-md--letter-spacing: 0.5px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 0.75rem;
+  --text-label-sm--line-height: 0.875rem;
+  --text-label-sm--letter-spacing: 1.2px;
+  --text-label-sm--font-weight: 700;
+
+  --text-mono-md: 0.875rem;
+  --text-mono-md--line-height: 1.25rem;
+  --text-mono-md--font-weight: 600;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 48px;
+  --spacing-section-lg: 80px;
+  --spacing-page-margin: 24px;
+
+  /* Transitions */
+  --duration-tilt-response: 120ms;
+  --duration-state-change: 180ms;
+  --duration-surface-enter: 450ms;
+  --ease-tilt-response: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* 3D Perspective & Gold Spotlight Card Effects */
+.tilt-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+  position: relative;
+  overflow: hidden;
+  transition: transform 140ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 180ms ease;
+}
+
+.tilt-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: radial-gradient(
+    420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(245, 197, 24, 0.55),
+    rgba(245, 197, 24, 0.12) 40%,
+    transparent 75%
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.tilt-card:hover::before {
+  opacity: 1;
+}
+
+.tilt-card-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    380px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+    rgba(245, 197, 24, 0.10),
+    transparent 65%
+  );
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 220ms ease;
+}
+
+.tilt-card:hover .tilt-card-glow {
+  opacity: 1;
+}
+
+/* Custom Range Slider */
+input[type="range"].gold-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #2e2e38;
+  outline: none;
+}
+
+input[type="range"].gold-slider:focus-visible {
+  outline: 2px solid #f5c518;
+  outline-offset: 4px;
+}
+
+input[type="range"].gold-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #f5c518;
+  border: 2px solid #0a0a0c;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(245, 197, 24, 0.5);
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+input[type="range"].gold-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.12);
+  background: #ffd53d;
+}
+
+input[type="range"].gold-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #f5c518;
+  border: 2px solid #0a0a0c;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(245, 197, 24, 0.5);
+}
+
+/* Subtle 3D Wireframe Ring Rotation */
+@keyframes spinSlow3D {
+  0% {
+    transform: rotateX(68deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateZ(360deg);
+  }
+}
+
+.wireframe-ring {
+  animation: spinSlow3D 22s linear infinite;
+  transform-style: preserve-3d;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wireframe-ring {
+    animation: none;
+  }
+  .tilt-card {
+    transform: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
